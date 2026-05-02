@@ -1,0 +1,21 @@
+{
+  "name": "terminal-bot",
+  "version": "2.0.0",
+  "description": "Comprehensive Discord security bot — anti-spam, anti-raid, auto-mod, nuke protection, and more.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "deploy": "node deploy.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["discord", "bot", "security", "moderation", "anti-spam", "anti-raid"],
+  "license": "MIT"
+}

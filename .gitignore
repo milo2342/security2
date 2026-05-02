@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment secrets — never commit this
+.env
+
+# Guild config data (auto-generated)
+data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
